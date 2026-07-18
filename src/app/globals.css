@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/*
+ * DominicanFood App semantic color roles.
+ * Refined from the Dominican blue / red / yellow / white identity into
+ * product roles rather than applying flag colors to every component.
+ */
+@theme {
+  --color-navy: #0a2540;
+  --color-navy-soft: #16375c;
+  --color-blue: #0b57d0;
+  --color-blue-dark: #0842a0;
+  --color-yellow: #f4b400;
+  --color-red: #ce1126;
+  --color-warm-white: #fbf8f2;
+  --color-cream: #f3ece0;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: var(--color-warm-white);
+  --foreground: var(--color-navy);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
