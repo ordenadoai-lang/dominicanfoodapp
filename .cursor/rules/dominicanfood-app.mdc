@@ -1,0 +1,34 @@
+---
+description: DominicanFood App — architecture and product rules
+globs:
+alwaysApply: true
+---
+
+# DominicanFood App
+
+## Stack
+
+- Next.js App Router, TypeScript (strict), Tailwind CSS
+- Server Components by default; Client Components only for browser interaction
+- Supabase/PostgreSQL later — demo data behind a repository interface until then
+- Deploy on Vercel
+
+## Product
+
+- Directory for discovering Dominican food businesses in the US — not a delivery marketplace
+- No checkout, payments, reviews, ratings, consumer accounts, or native app in early phases
+- Brand: "Dominican food, wherever you are."
+- Ordenado is infrastructure; discreet "Powered by Ordenado" in footer only
+
+## Critical link rule
+
+- "Order Direct" only for URLs owned or controlled by the restaurant
+- Never label DoorDash, Uber Eats, Grubhub, etc. as direct ordering
+- Primary action selection lives in one centralized utility — do not duplicate in UI
+
+## Engineering
+
+- No state-management library, ORM, map library, or analytics in foundation phase
+- Do not fetch server-owned data from Client Components
+- Location-first public experience; one restaurant brand may have multiple locations
+- Honest empty states; unfinished features labeled as future/not yet available

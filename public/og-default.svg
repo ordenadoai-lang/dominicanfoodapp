@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="DominicanFood App">
+  <rect width="1200" height="630" fill="#faf8f5"/>
+  <rect x="80" y="180" width="1040" height="270" rx="24" fill="#003b7a"/>
+  <text x="120" y="280" fill="#ffffff" font-family="Arial, sans-serif" font-size="54" font-weight="700">DominicanFood App</text>
+  <text x="120" y="350" fill="#f4b942" font-family="Arial, sans-serif" font-size="34">Dominican food, wherever you are.</text>
+</svg>
